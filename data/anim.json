@@ -1,0 +1,46 @@
+{
+  "_about": "The words of each animation step. {placeholders} are filled by the core (crates/core/src/anim.rs) from the step's own numbers. The long-division words are ported from Manim Calc's data/strings.json with its tests.",
+  "share": {
+    "setup": "{a} has {h} in the hundreds place, {t} in the tens place and {o} in the ones place. Share the blocks into {b} equal groups.",
+    "give": "Give each group {k} {place}. You used {used} {used_place}.",
+    "trade": "You don't have enough {places} for each group. Trade {left} {place} for {made} {next}.",
+    "rest": "You have {r} {place} left. That's too few for each group to get one. This is the remainder.",
+    "done": "Each group has {q}. So {a} ÷ {b} = {q}.",
+    "done_rem": "Each group has {q}. You have {r} left. So {a} ÷ {b} = {q} r {r}.",
+    "places": {
+      "hundreds": "hundreds",
+      "tens": "tens",
+      "ones": "ones",
+      "hundred": "hundred",
+      "ten": "ten",
+      "one": "one"
+    }
+  },
+  "area": {
+    "setup": "Make a rectangle with an area of {a}. One side is {b}.",
+    "part": "Take out {b} × {w} = {p}. That leaves {left}.",
+    "rest": "You have {left} left. It is less than {b}. This is the remainder.",
+    "done": "Add the parts. {sum}. So {a} ÷ {b} = {q}.",
+    "done_rem": "Add the parts. {sum}, with {r} left. So {a} ÷ {b} = {q} r {r}."
+  },
+  "line": {
+    "setup": "Start at {a}. Jump back in groups of {b}. Stop at zero or when you can’t make a full jump.",
+    "big": "Jump back ten groups of {b}. {a0} − {size} = {a1}.",
+    "one": "Jump back one group of {b}. {a0} − {b} = {a1}.",
+    "rest": "You have {left} left. That's less than {b}. You can't make a full jump. The remainder is {left}.",
+    "done": "Count the groups. {sum} = {q}. So {a} ÷ {b} = {q}.",
+    "done_rem": "Count the groups. {sum} = {q}, with {r} left. So {a} ÷ {b} = {q} r {r}.",
+    "done_jumps": "Count the jumps. {q} jumps of {b}. So {a} ÷ {b} = {q}.",
+    "done_jumps_rem": "Count the jumps. {q} jumps of {b}, with {r} left. So {a} ÷ {b} = {q} r {r}."
+  },
+  "long": {
+    "setup": "Write {a} under the bracket. Write {b} to its left.",
+    "skip": "{cur} is less than {b}. Use the next digit too. Now you have {next}.",
+    "digit": "{b} goes into {cur} {q} times. {q} × {b} = {p}. Write {q} on top.",
+    "zero_digit": "{b} goes into {cur} 0 times. Write 0 on top.",
+    "subtract": "{cur} − {p} = {r}.",
+    "bring": "Bring down the {d}. Now you divide {cur}.",
+    "done": "{a} ÷ {b} = {q}.",
+    "done_rem": "{a} ÷ {b} = {q} remainder {r}."
+  }
+}

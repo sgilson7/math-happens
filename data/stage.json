@@ -1,0 +1,8 @@
+{
+  "_about": "Presentation numbers for the animations and the Lab, read by the core (CLAUDE.md rule 4). Sizes are in SVG units; ms is the time a step stays on screen when playing.",
+  "width": 640, "height": 360, "margin": 16, "font": 18, "small_font": 14,
+  "ms": 1600,
+  "block": 12, "gap": 4,
+  "cell": 28,
+  "dot": 5
+}

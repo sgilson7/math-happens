@@ -1,0 +1,122 @@
+{
+ "_about": "Ways to reach an answer, and the words that show a student used one (MH-3). A problem's own number marks are in problems.json; number marks are checked first, then these words, in this order. A strategy's name fills {strategy} in a tutor line. 'card' is the card a strategy's model opens; 'model_order' is the order Show me a model offers cards in, starting from the taught strategy's card.",
+ "strategies": [
+  {
+   "id": "partial_quotients",
+   "name": "partial quotients",
+   "words": [
+    "chunk",
+    "chunks",
+    "partial",
+    "partial quotients"
+   ],
+   "card": "partial-area"
+  },
+  {
+   "id": "long_division",
+   "name": "long division",
+   "words": [
+    "bring down",
+    "brought down",
+    "long division",
+    "brought it down"
+   ],
+   "card": "long-division"
+  },
+  {
+   "id": "number_line",
+   "name": "a number line",
+   "words": [
+    "number line",
+    "jump",
+    "jumps",
+    "jumped",
+    "hop",
+    "hops",
+    "skip count",
+    "skip counted",
+    "count by",
+    "counted by"
+   ],
+   "card": "number-line"
+  },
+  {
+   "id": "base_ten",
+   "name": "base-ten blocks",
+   "words": [
+    "tens",
+    "ones",
+    "hundreds",
+    "blocks",
+    "trade",
+    "traded",
+    "rods",
+    "cubes"
+   ],
+   "card": "share-blocks"
+  },
+  {
+   "id": "area_model",
+   "name": "an area model",
+   "words": [
+    "area",
+    "box",
+    "boxes",
+    "rectangle"
+   ],
+   "card": "partial-area"
+  },
+  {
+   "id": "repeated_subtraction",
+   "name": "taking away groups",
+   "words": [
+    "took away",
+    "take away",
+    "subtracted",
+    "subtract",
+    "minus"
+   ],
+   "card": "number-line"
+  },
+  {
+   "id": "multiply_check",
+   "name": "multiplication",
+   "words": [
+    "times",
+    "multiply",
+    "multiplied",
+    "multiplication",
+    "x"
+   ],
+   "card": "check-multiply"
+  }
+ ],
+ "misconception_words": {
+  "subtracted": [
+   "subtract",
+   "subtracted",
+   "minus",
+   "take away",
+   "took away",
+   "takeaway"
+  ],
+  "multiplied": [
+   "times",
+   "multiply",
+   "multiplied",
+   "multiplication"
+  ],
+  "added": [
+   "add",
+   "added",
+   "plus",
+   "adding"
+  ]
+ },
+ "model_order": [
+  "partial-area",
+  "share-blocks",
+  "number-line",
+  "long-division"
+ ]
+}

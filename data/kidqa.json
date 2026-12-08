@@ -1,0 +1,221 @@
+{
+ "_about": "The blind set (MH-Q17 B): written 2026-12-07 by a fresh subagent that was given only the eleven card ids and names, never the card text, and told not to open any file. Its reply is kept here unchanged. The ranking in crates/core/src/rank.rs is scored on it in the core, and the page for teachers and parents shows that score. It is in data/ so the page can carry it; it is never shown to a student. Do not edit a request to make the score go up.",
+ "requests": [
+  {
+   "q": "the one with the little cubes and the long sticks",
+   "best": "share-blocks",
+   "also": []
+  },
+  {
+   "q": "what do i do when i cant give out the big hundred square do i trade it for tens",
+   "best": "share-blocks",
+   "also": [
+    "long-division"
+   ]
+  },
+  {
+   "q": "642 put into 3 groups with the cubes and rods",
+   "best": "share-blocks",
+   "also": [
+    "long-division"
+   ]
+  },
+  {
+   "q": "the rectangle one where you take away big parts like 100 at a time",
+   "best": "partial-area",
+   "also": [
+    "lab-area"
+   ]
+  },
+  {
+   "q": "my teacher said take out 10 groups first then 5 groups how does that work",
+   "best": "partial-area",
+   "also": [
+    "number-line"
+   ]
+  },
+  {
+   "q": "box method for 456 divide by 4",
+   "best": "partial-area",
+   "also": [
+    "lab-area"
+   ]
+  },
+  {
+   "q": "hop backwards on the line til you get to zero",
+   "best": "number-line",
+   "also": [
+    "lab-number-line"
+   ]
+  },
+  {
+   "q": "how many jumps of 6 to get from 84 down to 0",
+   "best": "number-line",
+   "also": [
+    "lab-number-line"
+   ]
+  },
+  {
+   "q": "why do you keep taking away the same number over and over",
+   "best": "number-line",
+   "also": []
+  },
+  {
+   "q": "how do you do 735 ÷ 5 the long way",
+   "best": "long-division",
+   "also": [
+    "partial-area"
+   ]
+  },
+  {
+   "q": "divsion with the house thing",
+   "best": "long-division",
+   "also": []
+  },
+  {
+   "q": "what does bring down mean",
+   "best": "long-division",
+   "also": []
+  },
+  {
+   "q": "where do i write the first number on top when 2 doesnt go into 1",
+   "best": "long-division",
+   "also": []
+  },
+  {
+   "q": "can i try the jumping myself",
+   "best": "lab-number-line",
+   "also": [
+    "number-line"
+   ]
+  },
+  {
+   "q": "i want to make my own hops on the line",
+   "best": "lab-number-line",
+   "also": [
+    "number-line"
+   ]
+  },
+  {
+   "q": "let me practice going backwards on a line with my numbers",
+   "best": "lab-number-line",
+   "also": [
+    "number-line"
+   ]
+  },
+  {
+   "q": "i want to cut up the rectangle my self",
+   "best": "lab-area",
+   "also": [
+    "partial-area"
+   ]
+  },
+  {
+   "q": "let me draw the big box and split it into pieces",
+   "best": "lab-area",
+   "also": [
+    "partial-area"
+   ]
+  },
+  {
+   "q": "make 24 into equal lines of dots",
+   "best": "lab-array",
+   "also": []
+  },
+  {
+   "q": "can i fill in the grid with stars myself",
+   "best": "lab-array",
+   "also": [
+    "lab-area"
+   ]
+  },
+  {
+   "q": "the egg carton dots one where i put them in",
+   "best": "lab-array",
+   "also": []
+  },
+  {
+   "q": "what is the r in my answer",
+   "best": "remainder",
+   "also": []
+  },
+  {
+   "q": "what does remander mean",
+   "best": "remainder",
+   "also": []
+  },
+  {
+   "q": "why is there 2 extra when i did 38 divided by 4",
+   "best": "remainder",
+   "also": [
+    "long-division"
+   ]
+  },
+  {
+   "q": "it doesnt come out even what do i do",
+   "best": "remainder",
+   "also": [
+    "remainder-story"
+   ]
+  },
+  {
+   "q": "how many vans do we need if theres 3 kids left over",
+   "best": "remainder-story",
+   "also": []
+  },
+  {
+   "q": "29 cookies 4 plates is the answer 7 or 8",
+   "best": "remainder-story",
+   "also": [
+    "remainder"
+   ]
+  },
+  {
+   "q": "do i add one more bus or not",
+   "best": "remainder-story",
+   "also": []
+  },
+  {
+   "q": "what do i do with the extra kids that dont fit on a team",
+   "best": "remainder-story",
+   "also": [
+    "remainder"
+   ]
+  },
+  {
+   "q": "how do i know if my answer is right",
+   "best": "check-multiply",
+   "also": []
+  },
+  {
+   "q": "teacher says check it with times how",
+   "best": "check-multiply",
+   "also": []
+  },
+  {
+   "q": "is 112 right for 448 / 4 can i times it back",
+   "best": "check-multiply",
+   "also": []
+  },
+  {
+   "q": "do i divide or times on this one",
+   "best": "which-operation",
+   "also": []
+  },
+  {
+   "q": "how do i know if its a divide problem",
+   "best": "which-operation",
+   "also": []
+  },
+  {
+   "q": "the story about 6 teams and 84 kids what am i supposed to do",
+   "best": "which-operation",
+   "also": []
+  },
+  {
+   "q": "plus minus times or divide i cant tell",
+   "best": "which-operation",
+   "also": []
+  }
+ ]
+}

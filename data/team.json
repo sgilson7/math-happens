@@ -1,0 +1,14 @@
+{
+  "_about": "The team's own words from their PDF mock-up (refs/design/DESIGN.md sections 2 and 4), kept as they wrote them, exclamation marks included. The name is allowed on the page by MH-Q14 B. copy.rs allows '!' in this file only, for that reason.",
+  "name": "M.A.T.H. Happens!",
+  "greeting": "Hey, Math Explorer! 👋",
+  "tagline": "Math is a journey. Let's figure it out together!",
+  "tutor_heading": "Let's solve it together!",
+  "your_turn": "Now it's your turn! What answer did you get?",
+  "tiles": [
+    {"id": "tutor", "label": "Math Tutor", "line": "Ask questions. Get hints. Learn step by step."},
+    {"id": "lab", "label": "Math Lab", "line": "Explore math with models and visuals."},
+    {"id": "challenges", "label": "Brain Challenges", "line": "Solve problems and explain your thinking."},
+    {"id": "progress", "label": "My Progress", "line": "Celebrate learning and track growth."}
+  ]
+}

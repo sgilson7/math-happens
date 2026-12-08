@@ -1,0 +1,10 @@
+{
+  "name": "M.A.T.H. Happens: Math Tutor and Math Lab",
+  "short_name": "M.A.T.H. Happens",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3fb",
+  "theme_color": "#5b2f9e",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

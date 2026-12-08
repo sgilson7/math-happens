@@ -1,0 +1,132 @@
+{
+ "_about": "The animation repository and the Lab, as the ranking sees them (MH-11). One card per animation or Lab model. 'shows' says what Watch opens: an animation with the card's own example numbers, or a Lab model with the student's numbers. The text is written in the words a fourth grader might use, by the agent, after the blind set came back (SECOND-ORDER.md R2.4). 'note' is shown under the animation; its numbers come from the example.",
+ "cards": [
+  {
+   "id": "share-blocks",
+   "title": "Share base-ten blocks",
+   "shows": {
+    "anim": "share-blocks",
+    "example": [
+     78,
+     3
+    ]
+   },
+   "text": "Share hundreds, tens and ones in equal groups. Use flats, rods and little cubes. If each group can't get one block, trade a hundred for ten tens or a ten for ten ones.",
+   "note": ""
+  },
+  {
+   "id": "partial-area",
+   "title": "Big chunks on an area model",
+   "shows": {
+    "anim": "partial-area",
+    "example": [
+     156,
+     6
+    ]
+   },
+   "text": "Use partial quotients. Draw a rectangle. One side is the number you divide by. Take out big chunks, like ten or twenty groups. Keep going until none are left. Add up the groups.",
+   "note": ""
+  },
+  {
+   "id": "number-line",
+   "title": "Jump back on a number line",
+   "shows": {
+    "anim": "number-line",
+    "example": [
+     84,
+     6
+    ]
+   },
+   "text": "Start at the big number. Jump back toward zero. Each small jump takes away one group. A big jump takes ten groups at once. Count the groups you took away. This is division.",
+   "note": ""
+  },
+  {
+   "id": "long-division",
+   "title": "Long division, one place at a time",
+   "shows": {
+    "anim": "long-division",
+    "example": [
+     952,
+     4
+    ]
+   },
+   "text": "Write the number under the bracket. Divide, multiply and subtract. Write each digit of the answer on top. Bring down the next digit. If the first digit is too small, use the next digit too.",
+   "note": ""
+  },
+  {
+   "id": "lab-number-line",
+   "title": "Try your own jumps on a number line",
+   "shows": {
+    "lab": "number-line"
+   },
+   "text": "Make your own jumps back with your numbers. Choose a big jump of ten groups or a jump of one group.",
+   "note": ""
+  },
+  {
+   "id": "lab-area",
+   "title": "Split your own area model",
+   "shows": {
+    "lab": "area"
+   },
+   "text": "Split your own rectangle into parts. Choose a part with a hundred groups, ten groups or one group. See how much is left.",
+   "note": ""
+  },
+  {
+   "id": "lab-array",
+   "title": "Fill your own array",
+   "shows": {
+    "lab": "array"
+   },
+   "text": "Fill rows and columns with dots. Add one column at a time or ten at a time. Keep going as long as you can fill a whole column. An array shows equal rows.",
+   "note": ""
+  },
+  {
+   "id": "remainder",
+   "title": "What is a remainder?",
+   "shows": {
+    "anim": "share-blocks",
+    "example": [
+     38,
+     4
+    ]
+   },
+   "text": "When things don’t share evenly, some are left over. The amount left is the remainder. Write it with r, like 9 r 2. It is less than the number you divide by.",
+   "note": "You have {r} left. That is the remainder. {a} ÷ {b} = {q} r {r}."
+  },
+  {
+   "id": "remainder-story",
+   "title": "What do you do with the leftovers?",
+   "shows": {
+    "anim": "number-line",
+    "example": [
+     30,
+     4
+    ]
+   },
+   "text": "Read the story. If people need seats in a van or bus, add one more van or bus. If you can’t use what is left, leave it out. Sometimes you can share it in parts.",
+   "note": "There are {a} people. Each van holds {b}. You fill {q} vans, with {r} people left. They need seats too. You need {q1} vans."
+  },
+  {
+   "id": "check-multiply",
+   "title": "Check division with multiplication",
+   "shows": {
+    "lab": "array"
+   },
+   "text": "Multiply your answer by the number you used to divide. Add what was left. You should get the number you started with.",
+   "note": ""
+  },
+  {
+   "id": "which-operation",
+   "title": "What math does the story need?",
+   "shows": {
+    "anim": "share-blocks",
+    "example": [
+     12,
+     3
+    ]
+   },
+   "text": "Read the story. Use division to make equal groups or count groups. Add or multiply to put groups together. Subtract to take some away.",
+   "note": "Share {a} into {b} equal groups. This is division. {a} ÷ {b} = {q}."
+  }
+ ]
+}

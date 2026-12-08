@@ -1,0 +1,108 @@
+{
+  "_about": "What the tutor says (MH-5 to MH-8). A row's lines are used in order: the first time the row is reached, the first line; the second time, the second; then the last one again. Nothing is chosen by chance (MH-6). {placeholders} are filled by the core (crates/core/src/tutor.rs). Every line is a draft until a teacher on the team checks it (MH-10). crates/core/tests/tutor.rs fills every line for every problem and fails if one states the answer before the student has.",
+  "status": "draft",
+  "rows": {
+    "correct_no_explanation": [
+      "Yes, {said} is right. Nice job. How do you know it makes sense? Show me your steps.",
+      "Yes, {said} is right. What did you do first with the {a} {things}?",
+      "Yes, {said} is right. Try this. First I ___. Then I ___. So my answer is {said}."
+    ],
+    "correct_explained": [
+      "Yes, {said} is right, and your steps fit the story. Nice job. Can you check it with multiplication?",
+      "Yes, {said} is right. Your steps make sense. You showed how you did the math."
+    ],
+    "correct_other_method": [
+      "Yes, {said} is right. You used {strategy}. It works here. Why does it work?",
+      "Yes, {said} is right. Nice work with {strategy}. How would you show a friend?"
+    ],
+    "incorrect": [
+      "Thanks for sharing {said}. Show me how you got it.",
+      "What did you do first with the {a} {things}?",
+      "Try a picture. Press Show me a model, or ask for a hint."
+    ],
+    "incorrect_explained": [
+      "Thanks for showing your steps. What do you get for {b} × {said}?",
+      "Try a new way. Press Show me a model, or ask for a hint."
+    ],
+    "not_understood": [
+      "{reword}",
+      "Take it one step at a time. How many {things} are there? How many {groups}?",
+      "That's okay. Press Give me a hint. We'll take it one step at a time."
+    ],
+    "question": [
+      "Try this one. {card}. Press Watch to see it.",
+      "Here’s one more way. {card}. Press Watch to see it."
+    ]
+  },
+  "misconceptions": {
+    "subtracted": [
+      "It looks like you may have taken {b} away from {a} one time. That gives {said}. The story asks us to {split}. How could you do that?",
+      "Taking away {b} once is a start. How many times can you take {b} away from {a}?"
+    ],
+    "multiplied": [
+      "You got {said}. That is more than {a}. We need to {split}. Can one group get more than we had at first?",
+      "Here, multiplying makes the number grow. Sharing makes each part smaller. Which fits the story?"
+    ],
+    "added": [
+      "Did you add {a} and {b}? That gives {said}. The story asks you to {split}. What math will help?",
+      "Adding puts groups together. Here you split a group into equal parts. What kind of math does that?"
+    ],
+    "dropped_part": [
+      "You found part of it. {b} × {said} = {product}. Is that all {a} {things}? Are any left?",
+      "You still have some {things} to share. How many more can each group get?"
+    ],
+    "dropped_zero": [
+      "Check the place value. {b} × {said} = {product}. Is that close to {a}? Look at the tens place.",
+      "Each group gets more than {said}. Which place needs a digit?"
+    ],
+    "decimal_remainder": [
+      "You put the amount left after a dot. A decimal point shows parts of a whole. How else can you show what's left?",
+      "Use r to show what is left. For example, 7 r 1. How would you write yours?"
+    ],
+    "left_off": [
+      "You shared most of them. Are any {things} left? How many?",
+      "Check your work. {b} × {said} = {product}. How many {things} are left?"
+    ],
+    "split_leftover": [
+      "You split the {things} that were left. The story asks how many whole {things} are left. How many is that?",
+      "Keep the {things} whole. Each group gets the same number. How many whole {things} are left?"
+    ],
+    "round_down": [
+      "You have {said} vans. That gives {product} students a seat. Does each student have a seat?",
+      "Some students still need a seat. How can we get them a seat too?"
+    ],
+    "kept_remainder": [
+      "You found the students who are left. Each needs a seat. How many vans do you need in all?",
+      "The students who are left need a ride too. How many vans do you need?"
+    ],
+    "part_van": [
+      "Part of a van can't give you a ride. How many whole vans will give each student a seat?",
+      "You need whole vans. Do you need one more or one less?"
+    ]
+  },
+  "buttons": {
+    "hint_done": [
+      "That's all my hints for this one. Try Show me a model, or tell me your first step."
+    ],
+    "model": [
+      "This model uses other numbers. Watch it. Then try your own in the Math Lab.",
+      "Here’s one more way to see it. Watch, then try your own numbers in the Math Lab."
+    ],
+    "explain": [
+      "Try these words. First I ___. Next I ___. My answer makes sense because ___.",
+      "What did you do with the {a} {things} first? What did you do next?"
+    ],
+    "check_none": [
+      "Type your answer first. Then I can help you check it."
+    ],
+    "check_whole": [
+      "Check {said}. {b} × {said} = {product}. Compare {product} with {a}. What do you see?"
+    ],
+    "check_remainder": [
+      "Check {said}. {b} × {q_said} = {product}. Then {product} + {r_said} = {sum}. Compare {sum} with {a}. What do you see?"
+    ],
+    "check_other": [
+      "Check {said} with a model. Press Show me a model. Compare it with your work."
+    ]
+  }
+}

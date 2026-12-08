@@ -1,0 +1,151 @@
+/* The look of the team's PDF mock-up, drawn fresh: a purple title, four
+   tiles in lavender, mint, peach and light blue, line icons, a rounded
+   tutor card. Sizes are for a school Chromebook first, then a tablet. */
+:root {
+  --ink: #1d232a;
+  --paper: #ffffff;
+  --page: #f6f3fb;
+  --muted: #4f5964;
+  --purple: #5b2f9e;
+  --purple-ink: #4b2a7a;
+  --lavender: #e9defb;
+  --mint: #d6f2e3;
+  --peach: #fde3cf;
+  --sky: #d9e9fb;
+  --tutor: #f1ecfa;
+  --me: #e7f4ec;
+  --focus: #1f6f8b;
+  --touch: 44px;
+  --radius: 16px;
+}
+* { box-sizing: border-box; }
+/* A display rule elsewhere must not show what the page hid. */
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 1.125rem/1.5 "Verdana", system-ui, sans-serif;
+  touch-action: manipulation;
+}
+main { max-width: 60rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#message:not(:empty) { color: #9b1c1c; font-weight: 600; }
+h2 { font-size: 1.35rem; margin: 0 0 0.5rem; color: var(--purple-ink); }
+p { margin: 0 0 0.6rem; }
+button {
+  font: inherit;
+  min-height: var(--touch);
+  min-width: var(--touch);
+  padding: 0.45rem 1rem;
+  margin: 0 0.5rem 0.5rem 0;
+  border-radius: 999px;
+  border: 2px solid var(--purple);
+  background: var(--paper);
+  color: var(--purple-ink);
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: var(--lavender); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button:focus-visible, textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+button.tone-current { background: var(--purple); color: #fff; }
+.detail { display: block; font-size: 0.95rem; color: var(--muted); }
+[data-term] { text-decoration: underline dotted; cursor: help; }
+.panel { margin: 0 0 1rem; }
+
+/* Navigation */
+.kind-nav .actions { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.kind-nav button { border-width: 1px; font-size: 1rem; }
+
+/* Home: the PDF's dark card and four tiles */
+.kind-hero {
+  background: #1e1633;
+  color: #fff;
+  border-radius: var(--radius) var(--radius) 0 0;
+  padding: 1.5rem 1.5rem 0.5rem;
+  margin: 0;
+}
+.kind-hero h2 { color: #c9a8ff; font-size: 2.2rem; letter-spacing: 0.02em; }
+.kind-hero .label { font-size: 1.5rem; font-weight: 700; }
+.kind-hero .text { color: #e6defa; }
+.kind-tiles { background: #1e1633; border-radius: 0 0 var(--radius) var(--radius); padding: 0.5rem 1.5rem 1.5rem; }
+.kind-tiles .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.kind-tiles button {
+  margin: 0;
+  border: none;
+  border-radius: var(--radius);
+  min-height: 9rem;
+  padding: 1rem 1rem 1rem 5.5rem;
+  text-align: left;
+  color: var(--ink);
+  background-repeat: no-repeat;
+  background-position: 1.25rem center;
+  background-size: 3rem;
+}
+.kind-tiles button .label { display: block; font-size: 1.4rem; font-weight: 700; }
+.kind-tiles button .detail { color: #333b44; font-size: 1.05rem; }
+.tone-tile-tutor { background-color: var(--lavender); background-image: url("icons/tutor.svg"); }
+.tone-tile-lab { background-color: var(--mint); background-image: url("icons/lab.svg"); }
+.tone-tile-challenges { background-color: var(--peach); background-image: url("icons/challenges.svg"); }
+.tone-tile-progress { background-color: var(--sky); background-image: url("icons/progress.svg"); }
+.kind-tiles button:disabled { opacity: 1; filter: saturate(0.35); border: 2px dashed #8a7fa3; }
+.kind-tiles button:disabled .detail { font-style: italic; }
+.kind-tiles button:hover:not(:disabled) { filter: brightness(0.96); }
+.kind-foot { text-align: center; margin-top: 1rem; }
+
+/* The tutor: the PDF's demo card */
+.kind-picker .actions { display: flex; flex-wrap: wrap; }
+.kind-picker button { font-size: 1rem; }
+.kind-problem, .kind-chat, .kind-help, .kind-answer, .kind-scene, .kind-steps, .kind-plain, .kind-library, .kind-moves {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(30, 22, 51, 0.12);
+}
+.kind-problem .label { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.9rem; color: var(--muted); }
+.kind-problem .text { font-weight: 700; font-size: 1.25rem; }
+.note { font-size: 0.95rem; color: var(--muted); font-style: italic; }
+.items { list-style: none; margin: 0; padding: 0; }
+.kind-chat .items li { border-radius: var(--radius); padding: 0.75rem 1rem; margin: 0 0 0.6rem; max-width: 46rem; }
+.kind-chat .who { display: block; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.kind-chat li.tone-tutor { background: var(--tutor); }
+.kind-chat li.tone-me { background: var(--me); margin-left: auto; max-width: 36rem; }
+.kind-chat li p { margin: 0.2rem 0 0.4rem; }
+.kind-chat { max-height: 26rem; overflow-y: auto; }
+.kind-help .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+.kind-help button { margin: 0; }
+.say { display: flex; gap: 0.5rem; align-items: stretch; flex-wrap: wrap; margin-bottom: 0.75rem; }
+.say textarea {
+  flex: 1 1 18rem;
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  border: 2px solid #b9a6dc;
+  resize: vertical;
+  min-height: var(--touch);
+}
+.say .submit { background: var(--purple); color: #fff; margin: 0; }
+
+/* Pictures: animations and the Lab */
+.kind-scene svg { display: block; width: 100%; height: auto; background: #fff; border: 1px solid #e3dcef; border-radius: 12px; }
+.kind-scene svg g { transition: transform 700ms ease, opacity 400ms ease; }
+.kind-scene svg g.enter { opacity: 0; }
+.kind-scene svg line, .kind-scene svg path { stroke-width: 2.5; }
+.kind-scene svg rect { stroke-width: 1; }
+.kind-scene svg text { font-family: inherit; font-weight: 600; dominant-baseline: auto; }
+.kind-scene .words { font-size: 1.2rem; font-weight: 600; margin-top: 0.75rem; }
+.kind-steps li { padding: 0.35rem 0.5rem; border-radius: 8px; }
+.kind-steps ol { list-style: decimal inside; }
+.kind-steps li p { display: inline; margin: 0; }
+.kind-steps li.tone-current { background: var(--lavender); font-weight: 600; }
+.kind-library li { border-bottom: 1px solid #ece6f6; padding: 0.75rem 0; }
+.kind-library .who { font-size: 1.15rem; color: var(--purple-ink); }
+
+@media (max-width: 40rem) {
+  .kind-tiles .actions, .kind-help .actions { grid-template-columns: 1fr; }
+  .kind-hero h2 { font-size: 1.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kind-scene svg g { transition: none; }
+}

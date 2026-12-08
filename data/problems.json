@@ -1,0 +1,234 @@
+{
+  "_about": "The first slice (MH-Q3 A): grade 4 multi-digit division. Every problem is a draft until a teacher on the team checks it (MH-10, MH-Q11 A). The core refuses a problem whose answer or misconception answers do not follow from its numbers (crates/core/src/problems.rs); crates/core/tests/answers.rs holds the same values worked by hand. Numbers in stories are {placeholders} the core fills from a and b. 'example' is the different problem a model or animation works, so a model shown from the tutor never works the student's own numbers (MH-5).",
+  "problems": [
+    {
+      "id": "pencils", "title": "Pencils", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 132, "b": 6, "form": "whole", "answer": "22", "taught": "partial_quotients", "example": [78, 3],
+      "things": "pencils", "groups": "classrooms",
+      "story": "A school has {a} pencils. Share them so all {b} classrooms get the same number. How many pencils does each classroom get?",
+      "opener": "You have {a} pencils and {b} classrooms. Each classroom gets the same number of pencils. What math will help you find how many go in each classroom?",
+      "split": "share {a} pencils equally among {b} classrooms",
+      "reword": "There are {a} pencils and {b} classrooms. Each classroom gets the same number of pencils. How many go in one classroom?",
+      "hints": [
+        "Use division. Share {a} pencils in {b} groups of the same size.",
+        "Start by giving each classroom {big} pencils. How many is that in all?",
+        "{b} × {big} = {bigp}. How many pencils are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["120", "12"], ["20", "2"]]},
+        {"id": "multiply_check", "numbers": [["6", "22"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "126"},
+        {"id": "multiplied", "answer": "792"},
+        {"id": "added", "answer": "138"},
+        {"id": "dropped_part", "answer": "20"},
+        {"id": "dropped_part", "answer": "2"}
+      ]
+    },
+    {
+      "id": "stickers", "title": "Stickers", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 96, "b": 4, "form": "whole", "answer": "24", "taught": "partial_quotients", "example": [84, 4],
+      "things": "stickers", "groups": "pages",
+      "story": "Jordan has {a} stickers. Jordan puts the same number on each of {b} pages. How many stickers go on each page?",
+      "opener": "You have {a} stickers and {b} pages. Each page gets the same number of stickers. What math will help you find how many go in each page?",
+      "split": "share {a} stickers equally across {b} pages",
+      "reword": "There are {a} stickers and {b} pages. Each page gets the same number of stickers. How many go on one page?",
+      "hints": [
+        "Use division. Share {a} stickers in {b} groups of the same size.",
+        "Start by giving each page {big} stickers. How many is that in all?",
+        "{b} × {big} = {bigp}. How many stickers are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["80", "16"], ["20", "4"]]},
+        {"id": "multiply_check", "numbers": [["4", "24"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "92"},
+        {"id": "multiplied", "answer": "384"},
+        {"id": "added", "answer": "100"},
+        {"id": "dropped_part", "answer": "20"},
+        {"id": "dropped_part", "answer": "4"}
+      ]
+    },
+    {
+      "id": "marbles", "title": "Marbles", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 145, "b": 5, "form": "whole", "answer": "29", "taught": "partial_quotients", "example": [75, 5],
+      "things": "marbles", "groups": "bags",
+      "story": "You have {a} marbles and {b} bags. Put the same number in each bag. How many marbles go in each bag?",
+      "opener": "You have {a} marbles and {b} bags. Each bag gets the same number of marbles. What math will help you find how many go in each bag?",
+      "split": "share {a} marbles equally among {b} bags",
+      "reword": "There are {a} marbles and {b} bags. Each bag gets the same number of marbles. How many go in one bag?",
+      "hints": [
+        "Use division. Share {a} marbles in {b} groups of the same size.",
+        "Start by giving each bag {big} marbles. How many is that in all?",
+        "{b} × {big} = {bigp}. How many marbles are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["100", "45"], ["20", "9"]]},
+        {"id": "multiply_check", "numbers": [["5", "29"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "140"},
+        {"id": "multiplied", "answer": "725"},
+        {"id": "added", "answer": "150"},
+        {"id": "dropped_part", "answer": "20"},
+        {"id": "dropped_part", "answer": "9"}
+      ]
+    },
+    {
+      "id": "crayons", "title": "Crayons", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 216, "b": 8, "form": "whole", "answer": "27", "taught": "partial_quotients", "example": [96, 8],
+      "things": "crayons", "groups": "tables",
+      "story": "An art room has {a} crayons. The teacher shares them across {b} tables. Each table gets the same number. How many crayons go on each table?",
+      "opener": "You have {a} crayons and {b} tables. Each table gets the same number of crayons. What math will help you find how many go in each table?",
+      "split": "share {a} crayons equally among {b} tables",
+      "reword": "There are {a} crayons and {b} tables. Each table gets the same number of crayons. How many go on one table?",
+      "hints": [
+        "Use division. Share {a} crayons in {b} groups of the same size.",
+        "Start by giving each table {big} crayons. How many is that in all?",
+        "{b} × {big} = {bigp}. How many crayons are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["160", "56"], ["20", "7"]]},
+        {"id": "multiply_check", "numbers": [["8", "27"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "208"},
+        {"id": "multiplied", "answer": "1728"},
+        {"id": "added", "answer": "224"},
+        {"id": "dropped_part", "answer": "20"},
+        {"id": "dropped_part", "answer": "7"}
+      ]
+    },
+    {
+      "id": "cards", "title": "Trading cards", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 312, "b": 3, "form": "whole", "answer": "104", "taught": "partial_quotients", "example": [618, 6],
+      "things": "cards", "groups": "friends",
+      "story": "{b} friends share {a} trading cards. Each friend gets the same number. How many cards does each friend get?",
+      "opener": "You have {a} cards and {b} friends. Each friend gets the same number of cards. What math will help you find how many go in each friend?",
+      "split": "share {a} cards equally among {b} friends",
+      "reword": "There are {a} cards and {b} friends. Each friend gets the same number of cards. How many go in one friend?",
+      "hints": [
+        "Use division. Share {a} cards in {b} groups of the same size.",
+        "Start by giving each friend {big} cards. How many is that in all?",
+        "{b} × {big} = {bigp}. How many cards are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["300", "12"], ["100", "4"]]},
+        {"id": "multiply_check", "numbers": [["3", "104"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "309"},
+        {"id": "multiplied", "answer": "936"},
+        {"id": "added", "answer": "315"},
+        {"id": "dropped_part", "answer": "100"},
+        {"id": "dropped_part", "answer": "4"},
+        {"id": "dropped_zero", "answer": "14"}
+      ]
+    },
+    {
+      "id": "apples", "title": "Apples", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 134, "b": 6, "form": "remainder", "answer": "22 r 2", "taught": "partial_quotients", "example": [75, 4],
+      "things": "apples", "groups": "baskets",
+      "story": "A farm stand has {a} apples and {b} baskets. Put as many as you can in the baskets. Each basket gets the same number. How many apples go in each basket? How many are left over?",
+      "opener": "You have {a} apples and {b} baskets. Each basket gets the same number of apples. What math will help you find how many go in each basket?",
+      "split": "share {a} apples equally among {b} baskets",
+      "reword": "There are {a} apples and {b} baskets. Each basket gets the same number of apples. How many go in one basket? How many are left?",
+      "hints": [
+        "Use division. Share {a} apples in {b} groups of the same size.",
+        "Start by giving each basket {big} apples. How many is that in all?",
+        "{b} × {big} = {bigp}. How many apples are left? Can each basket get more?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["120", "12"], ["20", "2"]]},
+        {"id": "multiply_check", "numbers": [["6", "22"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "128"},
+        {"id": "multiplied", "answer": "804"},
+        {"id": "added", "answer": "140"},
+        {"id": "decimal_remainder", "answer": "22.2"},
+        {"id": "left_off", "answer": "22"}
+      ]
+    },
+    {
+      "id": "vans", "title": "Field trip vans", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.OA.3 and NC.4.NBT.6 (to be checked)",
+      "a": 100, "b": 8, "form": "round_up", "answer": "13", "taught": "partial_quotients", "example": [30, 4],
+      "things": "students", "groups": "vans",
+      "story": "{a} students are going on a field trip. Each van holds {b} students. How many vans do they need so each student has a seat?",
+      "opener": "You have {a} students. Each van holds {b}. How can you find the number of vans?",
+      "split": "put {a} students in vans that hold {b} each",
+      "reword": "There are {a} students. Each van has {b} seats. How many vans will give each student a seat?",
+      "hints": [
+        "You have {a} students. Make groups of {b}. Use division.",
+        "Start with {big} vans. They hold {bigp} students. How many students still need a seat?",
+        "Look at the students who are left. Do they need a van too?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["80", "16"], ["10", "2"]]},
+        {"id": "multiply_check", "numbers": [["8", "13"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "92"},
+        {"id": "multiplied", "answer": "800"},
+        {"id": "added", "answer": "108"},
+        {"id": "round_down", "answer": "12"},
+        {"id": "kept_remainder", "answer": "12 r 4"},
+        {"id": "decimal_remainder", "answer": "12.4"},
+        {"id": "part_van", "answer": "12.5"}
+      ]
+    },
+    {
+      "id": "cookies", "title": "Cookies", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 87, "b": 4, "form": "remainder", "answer": "21 r 3", "taught": "partial_quotients", "example": [47, 3],
+      "things": "cookies", "groups": "plates",
+      "story": "You have {a} cookies and {b} plates. Put as many as you can on the plates. Each plate gets the same number. How many cookies go on each plate? How many are left over?",
+      "opener": "You have {a} cookies and {b} plates. Each plate gets the same number of cookies. What math will help you find how many go in each plate?",
+      "split": "share {a} cookies equally across {b} plates",
+      "reword": "There are {a} cookies and {b} plates. Each plate gets the same number of cookies. How many go on one plate? How many are left?",
+      "hints": [
+        "Use division. Share {a} cookies in {b} groups of the same size.",
+        "Start by giving each plate {big} cookies. How many is that in all?",
+        "{b} × {big} = {bigp}. How many cookies are left? Can each plate get more?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["80", "4"], ["20", "1"]]},
+        {"id": "multiply_check", "numbers": [["4", "21"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "83"},
+        {"id": "multiplied", "answer": "348"},
+        {"id": "added", "answer": "91"},
+        {"id": "decimal_remainder", "answer": "21.3"},
+        {"id": "left_off", "answer": "21"},
+        {"id": "split_leftover", "answer": "21.75"}
+      ]
+    },
+    {
+      "id": "chairs", "title": "Chairs", "status": "draft", "grade": 4, "strand": "Multi-digit operations", "standard": "NC.4.NBT.6 (to be checked)",
+      "a": 504, "b": 7, "form": "whole", "answer": "72", "taught": "partial_quotients", "example": [252, 6],
+      "things": "chairs", "groups": "rows",
+      "story": "A gym has {a} chairs. Set them out in {b} rows with the same number in each row. How many chairs go in each row?",
+      "opener": "You have {a} chairs and {b} rows. Each row has the same number of chairs. What math will help you find how many go in each row?",
+      "split": "share {a} chairs equally among {b} rows",
+      "reword": "There are {a} chairs and {b} rows. Each row has the same number of chairs. How many go in one row?",
+      "hints": [
+        "Use division. Share {a} chairs in {b} groups of the same size.",
+        "Start by giving each row {big} chairs. How many is that in all?",
+        "{b} × {big} = {bigp}. How many chairs are left?"
+      ],
+      "strategies": [
+        {"id": "partial_quotients", "numbers": [["490", "14"], ["70", "2"]]},
+        {"id": "multiply_check", "numbers": [["7", "72"]]}
+      ],
+      "misconceptions": [
+        {"id": "subtracted", "answer": "497"},
+        {"id": "multiplied", "answer": "3528"},
+        {"id": "added", "answer": "511"},
+        {"id": "dropped_part", "answer": "70"},
+        {"id": "dropped_part", "answer": "2"}
+      ]
+    }
+  ]
+}

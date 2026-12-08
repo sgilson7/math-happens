@@ -1,0 +1,12 @@
+{
+  "_about": "Colours for the animations and the Lab (MH-14). crates/core/tests/colour.rs, ported from Formula Builder, checks that each reads on the paper and that the shape tones stay apart in normal vision and for a deuteranope. Every tone is also told apart by shape and a label, never by colour alone.",
+  "paper": "#ffffff",
+  "ink": "#1d232a",
+  "line": "#5a646e",
+  "hundred": "#6a3fa0",
+  "ten": "#1f6f8b",
+  "one": "#b5541c",
+  "part": "#2e7d4f",
+  "group": "#f1ecfa",
+  "answer": "#9b1c1c"
+}

@@ -1,0 +1,25 @@
+{
+ "_about": "The page for teachers and parents (P11, MH-15): what the tutor is, what it can't do, where it's wrong, what it keeps, and who made it. No student reads it, so the words a student never sees ('wrong') are allowed here (copy.rs ALLOWED). Counts are {placeholders} the core fills.",
+ "sections": [
+  {
+   "heading": "How the tutor works",
+   "text": "The tutor follows rules and looks for words. It isn't a chatbot model. It checks the number a student types against the answer key and known wrong answers. It looks for words that show how the student solved the problem. Then it picks a reply a person wrote. The same input in the same state gets the same reply."
+  },
+  {
+   "heading": "What the tutor can do",
+   "text": "The tutor covers {problems} grade 4 division problems so far. It can't read handwriting or pictures. It looks for a few numbers and words in a long explanation. It doesn't know the student or remember what they said after the page closes."
+  },
+  {
+   "heading": "What still needs checking",
+   "text": "A teacher on the team still needs to check {drafts} of {problems} problems and all {lines} tutor lines. In our word search test, the best card came first for {top1} of {asked} requests. It came in the top three for {top3}. If the tutor doesn't know an answer a student types, it asks how they got it."
+  },
+  {
+   "heading": "What the site keeps",
+   "text": "What a student types stays on their device. It's gone when the page closes. There are no accounts, no analytics and no calls to another site. A student can save their work as a file and choose to show it to you."
+  },
+  {
+   "heading": "Who made it",
+   "text": "A team of teachers designed the tool for the Presidential SI Challenge. Sam Gilson built it with Builder and Claude, an AI model. Claude drafted the code, problems and tutor lines for the team to check."
+  }
+ ]
+}
